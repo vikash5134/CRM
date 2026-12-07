@@ -1,0 +1,12 @@
+import React from 'react';
+
+function Student({name,age}) {
+    return(
+        <div>
+        <h2>{name}</h2>
+        <p>Age: {age}</p>
+        </div>
+    );
+}
+
+export default Student
